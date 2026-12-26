@@ -1,1 +1,1 @@
-{"url":"https://github.com/zennai1/ireina/releases/download/v2.1.5/ireina-setup-2.1.5.exe","notes":"养成计算的材料清单按项数自动分列，一屏看完不用拉滑条；同时带上重启自消失、日志并发丢行、米游社凭证写入、提权数据目录、老数据迁移等 6 处修复。","publishedAt":"2026-12-27","version":"2.1.5","sha256":"62f02e29b58b5644bc25c2263c9371928f5300529cca61a28b4516f6f4a126b9"}
+{"url":"https://github.com/zennai1/ireina/releases","notes":"启动器启动后自动检查更新：有新版本直接弹窗，已是最新时静默。","publishedAt":"2026-12-27","version":"2.1.2","sha256":""}

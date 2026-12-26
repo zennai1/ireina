@@ -1,1 +1,7 @@
-{"version":"2.0.9","url":"https://github.com/zennai1/ireina/releases/latest","notes":"Test build for update flow.","publishedAt":"2026-12-26"}
+{
+  "version": "2.0.9",
+  "url": "https://github.com/zennai1/ireina/releases/download/v2.0.9/ireina-setup-2.0.9.exe",
+  "notes": "发现新版本后弹出窗口，可直接在窗口里下载并安装，带下载进度和文件校验。",
+  "publishedAt": "2026-12-26",
+  "sha256": "093471672a379fe2661e757cf754a7aa0854f3f212680df10c9575e2880b91e2"
+}

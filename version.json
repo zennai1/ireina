@@ -1,1 +1,1 @@
-{"url":"https://github.com/zennai1/ireina/releases/download/v2.0.11/ireina-setup-2.0.11.exe","notes":"临时测试用：检查更新弹窗禁用态样式验证。","sha256":"9b653f50ba26415aba17d5c201ba010fec20c1c8b6ce8a4c2aa4ce0a6df4d1e4","publishedAt":"2026-12-26","version":"2.0.13"}
+{"sha256":"fec01da519d760b4e53ff91298d33b6561cd8aab185da4c5a7fff7c2d7ba2fdc","publishedAt":"2026-12-26","version":"2.0.12","notes":"修复更新弹窗中禁用按钮显示为白色的问题。","url":"https://github.com/zennai1/ireina/releases/download/v2.0.12/ireina-setup-2.0.12.exe"}

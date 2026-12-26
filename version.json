@@ -1,7 +1,7 @@
 {
-  "version": "2.0.9",
-  "url": "https://github.com/zennai1/ireina/releases/download/v2.0.9/ireina-setup-2.0.9.exe",
-  "notes": "发现新版本后弹出窗口，可直接在窗口里下载并安装，带下载进度和文件校验。",
+  "version": "2.0.11",
+  "url": "https://github.com/zennai1/ireina/releases/download/v2.0.11/ireina-setup-2.0.11.exe",
+  "notes": "跨版本更新验证：从 2.0.9 直接升到 2.0.11。",
   "publishedAt": "2026-12-26",
-  "sha256": "dca4b258f9c2760f5a82596a7db73c0ae438fc67a2545ca26ac4d3d5f05bf505"
+  "sha256": "9b653f50ba26415aba17d5c201ba010fec20c1c8b6ce8a4c2aa4ce0a6df4d1e4"
 }

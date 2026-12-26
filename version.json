@@ -1,7 +1,7 @@
 {
-  "url": "https://github.com/zennai1/ireina/releases",
-  "notes": "启动器启动后自动检查更新：有新版本直接弹窗，已是最新时静默。",
-  "publishedAt": "2026-12-27",
-  "version": "2.1.2",
-  "sha256": ""
+  "version": "2.1.3",
+  "url": "https://github.com/zennai1/ireina/releases/latest",
+  "notes": "更新链路复测",
+  "sha256": "278d3827ffcd4b58128b3e08692558f58d4be0a75113a5eca0d3a98a9aea1a83",
+  "publishedAt": "2026-12-27"
 }

@@ -1,7 +1,1 @@
-{
-  "version": "2.1.7",
-  "url": "https://github.com/zennai1/ireina/releases/download/v2.1.7/ireina-setup-2.1.7.exe",
-  "notes": "修复卸载数据清理、更新直链解析、配置原子写入等若干问题。",
-  "sha256": "dcadc35c378db22cad582ad58918ff7969ab593f37812d5304f155782897a077",
-  "publishedAt": "2026-12-27"
-}
+{"url":"https://github.com/zennai1/ireina/releases","notes":"启动器启动后自动检查更新：有新版本直接弹窗，已是最新时静默。","publishedAt":"2026-12-27","version":"2.1.2","sha256":""}

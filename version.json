@@ -1,7 +1,7 @@
 {
-  "version": "2.1.7",
-  "url": "https://github.com/zennai1/ireina/releases/download/v2.1.7/ireina-setup-2.1.7.exe",
-  "notes": "修复卸载数据清理、更新直链解析、配置原子写入等若干问题。",
-  "sha256": "dcadc35c378db22cad582ad58918ff7969ab593f37812d5304f155782897a077",
-  "publishedAt": "2026-12-27"
+  "version": "2.2.0",
+  "url": "https://github.com/zennai1/ireina/releases/download/v2.2.0/ireina-setup-2.2.0.exe",
+  "notes": "关于页新增玩家交流群（QQ 群 793463759，点击复制）；修复旅行便签、免责声明、更新下载窗旧青色主题；修复账号选择窗复制 Cookie 文案卡住、新增米游社账号读角色失败状态错位、最小化关窗保存异常窗口尺寸。",
+  "sha256": "caf3f619223d2d4ec7084c956f5972d5cd243ab5dd45e346913f1188d8328b28",
+  "publishedAt": "2026-12-30"
 }

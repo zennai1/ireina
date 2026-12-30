@@ -1,7 +1,7 @@
 {
   "version": "2.2.11",
   "url": "https://github.com/zennai1/ireina/releases/download/v2.2.11/ireina-setup-2.2.11.exe",
-  "notes": "优化了解帧逻辑，修复了一些已知 bug；新增版本更新弹窗；免责声明只在首次启动时提示一次。",
-  "sha256": "e4718727c3afb0b95e027cf3655ff2256a0f1d128d94ddc868955888928c63a4",
+  "notes": "优化了解帧逻辑，修复了一些已知 bug；新增版本更新弹窗；免责声明只在首次启动时提示一次；安装器支持自动识别原安装位置并一键覆盖更新，同时清理旧版不再需要的残留文件。",
+  "sha256": "953443fb5e5d8e1f84cf4ce7eb1a05b6081397ba5f4269f6193e60accb211778",
   "publishedAt": "2026-12-30"
 }

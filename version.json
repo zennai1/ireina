@@ -1,7 +1,7 @@
 {
-  "version": "2.2.1",
-  "url": "https://github.com/zennai1/ireina/releases/download/v2.2.1/ireina-setup-2.2.1.exe",
-  "notes": "设置新增「卡片效果」切换（毛玻璃 / 半透明）；修复滚动时毛玻璃卡片边缘由模糊变清晰、背景图跟随滑动等显示问题；修复抽卡预算切换大保底/小保底以及背包、探索度、旅行者札记、成就、养成计算、周期挑战、账号与配置等页面重建卡片时底色深浅不一致的问题；优化工具箱各页面刷新性能。",
-  "sha256": "0562686e062c429e6b118a728e9f2aa82a3c6301c29ec5a0f39511cb9b35cec7",
+  "version": "2.2.11",
+  "url": "https://github.com/zennai1/ireina/releases/download/v2.2.11/ireina-setup-2.2.11.exe",
+  "notes": "优化了解帧逻辑，修复了一些已知 bug；新增版本更新弹窗；免责声明只在首次启动时提示一次。",
+  "sha256": "e4718727c3afb0b95e027cf3655ff2256a0f1d128d94ddc868955888928c63a4",
   "publishedAt": "2026-12-30"
 }

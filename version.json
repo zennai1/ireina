@@ -1,7 +1,7 @@
 {
-  "version": "2.2.12",
-  "url": "https://github.com/zennai1/ireina/releases/download/v2.2.12/ireina-setup-2.2.12.exe",
-  "notes": "修复米游社战绩读取与人机验证问题：深境螺旋返回 5003 时不再误判整号风控、不清空已读取的剧诗与幽境危战数据；修复「验证并刷新」报 10306，只有接口返回 1034 才弹出验证；修复剧诗、幽境危战和角色练度的验证路径；角色练度回退旧缓存时明确提示原因。",
-  "sha256": "a7c5a2da1521c3ea7d24cd32677c3df677da6f34f336368cb6ac31b2975b70f2",
+  "version": "2.2.13",
+  "url": "https://github.com/zennai1/ireina/releases/download/v2.2.13/ireina-setup-2.2.13.exe",
+  "notes": "修复安装程序在部分电脑上因缺少 xz 导致解压失败的问题，改为内置 zip 载荷，不再依赖系统 tar/xz；优化主页标题视觉：调整大小和位置，保留原字形并加入月白渐变、金色细线与英文副标。",
+  "sha256": "3f0d1fdd20fd55aed4ae22706874d39a345570549c9202a2b78b8129d85a4fb9",
   "publishedAt": "2026-12-31"
 }

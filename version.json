@@ -1,7 +1,7 @@
 {
-  "version": "2.2.13",
-  "url": "https://github.com/zennai1/ireina/releases/download/v2.2.13/ireina-setup-2.2.13.exe",
-  "notes": "修复安装程序在部分电脑上因缺少 xz 导致解压失败的问题，改为内置 zip 载荷，不再依赖系统 tar/xz；优化主页标题视觉：调整大小和位置，保留原字形并加入月白渐变、金色细线与英文副标。",
-  "sha256": "3f0d1fdd20fd55aed4ae22706874d39a345570549c9202a2b78b8129d85a4fb9",
-  "publishedAt": "2026-12-31"
+  "version": "2.2.15",
+  "url": "https://github.com/zennai1/ireina/releases/download/v2.2.15/ireina-setup-2.2.15.exe",
+  "notes": "修复已知bug。",
+  "sha256": "fb2756bfcdaa99127e96754e7489e353eb7918b0e7eb542db99eaf1f0d7b1314",
+  "publishedAt": "2027-01-01"
 }
